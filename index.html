@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin:20px;">
+
+    <h1>Question <span id="currQuesNo"></span> / <span id="totalQuesNo"></span></h1>
+    <h3 id="displayQuestion"></h3>
+    <div id="displayOptions" style="margin:15px;"></div>
+    <div style="margin-top:20px;">
+        <button onclick="prevQuestion()" style="padding:10px 20px; margin:5px; cursor:pointer;">Previous</button>
+        <button onclick="nextQuestion()" style="padding:10px 20px; margin:5px; cursor:pointer;">Next</button>
+    </div>
+
+    <h1 id="timerDisplay" style="margin-top:30px; color:red;"></h1>
+
+    <script src="app.js"></script>
+</body>
+</html>
